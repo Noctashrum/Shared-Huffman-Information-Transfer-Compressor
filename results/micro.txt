@@ -1,0 +1,14 @@
+256-symbol construction, us/tree: heap=5.456 queue=1.246 speedup=4.378x
+256-symbol code generation + encode 4 B, us/model: vectors=8.724 direct_tree=1.084 speedup=8.046x
+random raw 1MiB ms: encode=0.289 decode=2.115
+  plain 24MiB pack=20.882 ms; 1149.321 MiB/s; frames=24 reuse=0 predicted=0
+periodic raw 1MiB ms: encode=0.896 decode=2.858
+  plain 24MiB pack=24.849 ms; 965.818 MiB/s; frames=24 reuse=0 predicted=0
+  optimized 24MiB pack=25.240 ms; 950.872 MiB/s; frames=24 reuse=23 predicted=24
+constant raw 1MiB ms: encode=0.722 decode=0.777
+  plain 24MiB pack=21.573 ms; 1112.497 MiB/s; frames=24 reuse=0 predicted=0
+  optimized 24MiB pack=21.978 ms; 1091.991 MiB/s; frames=24 reuse=23 predicted=0
+reused-random raw 1MiB ms: encode=0.302 decode=2.157
+  plain 24MiB pack=20.866 ms; 1150.169 MiB/s; frames=24 reuse=0 predicted=0
+  optimized 24MiB pack=20.811 ms; 1153.236 MiB/s; frames=24 reuse=23 predicted=0
+sink=2452764130

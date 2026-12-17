@@ -1,0 +1,7 @@
+# The release archive uses the same text bytes on every checkout.
+* text=auto eol=lf
+*.bin binary
+*.png binary
+*.shit binary
+*.ico binary
+*.zip binary

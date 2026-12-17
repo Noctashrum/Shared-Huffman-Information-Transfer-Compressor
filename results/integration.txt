@@ -1,0 +1,22 @@
+PASS 13 v2 packets vs independent byte model, Unicode paths and binary files
+PASS CLI v2 banana.shit ref=BANANA exit=0 output=BANANA
+PASS CLI v2 banana.shit ref=XYZYZY exit=0 output=BANANA
+PASS CLI v2 banana.shit ref=XYYZYZ exit=4 output=<absent>
+PASS CLI v1 banana.shit ref=BANANA exit=0 output=BANANA
+PASS CLI v1 banana.shit ref=XYZYZY exit=0 output=BANANA
+PASS CLI v1 banana.shit ref=XYYZYZ exit=4 output=<absent>
+PASS CLI v2 xyz.shit ref=BANANA exit=0 output=XYZYZY
+PASS CLI v2 xyz.shit ref=XYZYZY exit=0 output=XYZYZY
+PASS CLI v2 xyz.shit ref=XYYZYZ exit=4 output=<absent>
+PASS CLI v1 xyz.shit ref=BANANA exit=0 output=XYZYZY
+PASS CLI v1 xyz.shit ref=XYZYZY exit=0 output=XYZYZY
+PASS CLI v1 xyz.shit ref=XYYZYZ exit=4 output=<absent>
+PASS isolated directory with only relocated archive and equivalent reference
+PASS 19 malformed archives, legacy duplicate leaf, uint64 lengths, corrupt digest
+SKIP symlink creation (conditional on Windows privileges)
+PASS usage, I/O, wrong lengths/patterns, no changes on failure, protected: BANANA banana.shit hardlink keep junction/source
+PASS joined cross-restore [XY,empty,ZYZY] -> [BA,empty,NANA], one 1024 B packet
+PASS wrong boundary, missing member, changed pattern, overlap, and no-clobber rollback
+PASS duplicate basenames, nested empty directories, 34 empty files
+PASS mixed parallel and streaming I/O, frame-spanning files and archive inside reference folder
+PASS CLI suite

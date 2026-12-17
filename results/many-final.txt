@@ -1,0 +1,4 @@
+pack 7.5242s, 10000 files, 2527110 B, 3 Huffman frames, 0 reused models
+archive = 1024 B, one file, no sidecar
+unpack 2.3237s, 10000 files, 2527110 B, 3 Huffman frames, 0 reused models
+PASS 10000 files byte-for-byte, including empty files and a nested empty directory

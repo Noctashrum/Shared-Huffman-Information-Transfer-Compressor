@@ -1,0 +1,39 @@
+SHIT 1.0    Shared Huffman Information Transfer
+Windows x64
+
+Keep every original. A .shit file is always 1,024 bytes and requires an
+external reference to restore data. Keeping the originals and the archive
+uses 1,024 more logical bytes. Do not use this as your only backup.
+
+Desktop
+Extract the portable ZIP. Keep SHIT Studio.exe and shitcore.dll together.
+The desktop application requires .NET Framework 4.8 or newer. Its interface
+is in Simplified Chinese.
+
+1. Press Ctrl+1 for 压缩 (pack). Drop files and folders into the window.
+   Choose a destination outside the inputs and click 开始压缩 (start).
+   The entire selection produces one archive.
+2. Press Ctrl+2 for 解压 (unpack). Open the archive and select the same
+   original files or folders as references. Then click 开始解压 (start).
+3. Check the restored data before moving or changing your references.
+   A single file restores to a new file. Collections restore to a new
+   folder. File names and directory structure come from the references.
+   The default setting adds a suffix if the destination already exists.
+
+Ctrl+O           Choose a file
+Ctrl+Shift+O     Choose a folder
+Ctrl+S           Choose the destination
+Ctrl+Enter       Start
+Esc              Cancel
+
+Command line
+The standalone shit.exe supports --help and --version. Run in PowerShell
+from the extracted folder. Use new output names on each run.
+
+    .\shit.exe pack .\Quickstart.en.txt -o .\guide.shit
+    .\shit.exe inspect .\guide.shit
+    .\shit.exe unpack .\guide.shit --ref .\Quickstart.en.txt -o .\restored.txt
+
+To restore the source code, download SHIT-1.0-source.zip and the matching
+SHIT-1.0-source.shit from the same release. Extract the ZIP into a fresh
+directory. Use the contents exactly as supplied. Keep build output outside it.

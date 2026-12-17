@@ -1,0 +1,19 @@
+PASS standalone encoder and decoder: all 6 stream vectors, 1 and 32768 B blocks
+PASS 6 cross-decode candidates including both rejected permutations
+PASS 150 seeded bijections: identical packed streams and cross restoration
+PASS invalid bits, split code at 32 KiB, 255-bit codes across 1-byte blocks
+PASS counts beyond 32 bits and uint64 overflow checks
+PASS second-pass growth, shrinkage, new symbol, reorder, read failure and excess output
+PASS mid-write error cleanup and no-clobber publication race
+PASS 10000 trees matched the v1 min-heap node by node (including tie order)
+PASS v2 BANANA <- BANANA : d2 00 / 9 bits -> BANANA verified
+PASS v2 BANANA <- XYZYZY : d2 00 / 9 bits -> BANANA verified
+PASS v2 BANANA <- XYYZYZ : c9 00 / 9 bits -> BAANAN rejected
+PASS v2 XYZYZY <- BANANA : d2 00 / 9 bits -> XYZYZY verified
+PASS v2 XYZYZY <- XYZYZY : d2 00 / 9 bits -> XYZYZY verified
+PASS v2 XYZYZY <- XYYZYZ : c9 00 / 9 bits -> XYYZYZ rejected
+PASS same residual for AAAA, ABAB and ABCD; earlier v2 preview remains readable
+PASS 200 v2 bijections, actual pack/unpack streams identical, no rewind
+PASS repeat plan reused 4/7 models; all frames encoded: 6291545 bits in 28 chunks
+PASS bad repeat hint, pack/unpack cancellation and worker exception propagation
+PASS logical length and complete band coverage up to uint64 max, including 100 TB and 100 TiB (no payload I/O)

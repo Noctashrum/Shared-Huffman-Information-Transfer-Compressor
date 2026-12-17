@@ -1,0 +1,6 @@
+Generated 4294967419 B, count(A)=4294967416
+pack: 6.717 s, PeakWorkingSetSize=32432128 B
+压缩完成，1 个文件，共 4294967419 B，生成 1 个压缩包 (1024 B)。请保留原文件或等价参考文件。
+unpack: 47.320 s, PeakWorkingSetSize=32317440 B
+解压完成，1 个文件，共 4294967419 B，长度及 SHA-256 校验通过。
+PASS: compared 4294967419 bytes, SHA-256=392473e372e4eb15eea8d0cde5bbf607adae166a6c53d91bf1741b8ca908472b

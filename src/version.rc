@@ -1,0 +1,39 @@
+#pragma code_page(65001)
+#include <winver.h>
+#ifdef SHIT_DLL
+# define IMAGE_NAME "shitcore.dll"
+# define IMAGE_DESCRIPTION "SHIT 压缩引擎"
+# define IMAGE_TYPE VFT_DLL
+#else
+# define IMAGE_NAME "shit.exe"
+# define IMAGE_DESCRIPTION "SHIT 命令行"
+# define IMAGE_TYPE VFT_APP
+#endif
+
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE IMAGE_TYPE
+ FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "CompanyName", "赤石科技\0"
+   VALUE "FileDescription", IMAGE_DESCRIPTION "\0"
+   VALUE "FileVersion", "1.0.0.0\0"
+   VALUE "InternalName", IMAGE_NAME "\0"
+   VALUE "OriginalFilename", IMAGE_NAME "\0"
+   VALUE "ProductName", "SHIT\0"
+   VALUE "ProductVersion", "1.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0804, 1200
+ END
+END

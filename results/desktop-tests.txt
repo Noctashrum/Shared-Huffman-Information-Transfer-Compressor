@@ -1,0 +1,17 @@
+PASS deduplicate queue
+PASS two inputs form one 1024-byte archive and share one Huffman frame
+PASS transfer whole batch to extraction
+PASS atomic group output
+PASS collection requires references
+PASS missing reference keeps start disabled
+PASS reference order independent
+PASS preserve existing destination
+PASS single file
+PASS mismatched reference leaves no output
+PASS GUI cross-restore v2
+PASS GUI cross-restore v1
+PASS recursive folders with ordinary files
+PASS recursive batch publishes one packet
+PASS can replace the original set
+PASS decimal 100 TB display
+PASS late cancellation cleans staged directory
